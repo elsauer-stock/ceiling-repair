@@ -1,0 +1,29 @@
+<div class="popup" id="callbackPopup" aria-hidden="true">
+  <div class="popup__overlay" data-close-popup></div>
+
+  <div class="popup__content" role="dialog" aria-modal="true" aria-labelledby="popupTitle">
+    <button class="popup__close" type="button" aria-label="Закрыть окно" data-close-popup>
+      ×
+    </button>
+
+    <h2 id="popupTitle" class="popup__title">Заказать звонок</h2>
+    <p class="popup__text">Оставьте контакты, и мы свяжемся с вами в ближайшее время.</p>
+
+    <form
+      class="form popup__form"
+      action="https://formspree.io/f/mnjopgpn"
+      method="POST"
+    >
+      <input type="hidden" name="Тип заявки" value="Заказать звонок" />
+      <input type="hidden" name="_subject" value="Новая заявка: Заказать звонок" />
+      <input type="text" name="_gotcha" style="display:none" />
+
+      <input type="text" name="Имя" placeholder="Ваше имя" required />
+      <input type="tel" name="Телефон" placeholder="Ваш телефон" required />
+      <input type="email" name="Email" placeholder="Ваш email (необязательно)" />
+      <textarea name="Комментарий" placeholder="Комментарий"></textarea>
+
+      <button type="submit" class="btn">Отправить</button>
+    </form>
+  </div>
+</div>
